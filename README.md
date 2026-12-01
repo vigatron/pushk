@@ -6,13 +6,32 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Preprint](https://img.shields.io/badge/Preprint-telegra.ph-blue)](https://telegra.ph/PUSH-Archiver-representation-first-compression-03-23)
 
-> **Important note (March 2026):** The project has been officially renamed from **PUSH** to **PUSHK** to avoid name collisions with legacy archivers and unrelated projects. All documentation, source code, and references have been updated accordingly.
 
-## Abstract: A New Paradigm for Entropy Management
+> **Update (December 1, 2026) — scope correction & release status.**
+> PUSHK is **not a new paradigm**: it is a domain-specific variant of the existing
+> representation-first (transform-based) compression family — the same lineage as BWT,
+> delta/move filters and structural preprocessors. The earlier “paradigm shift” wording
+> should be read in this narrower sense.
+
+The **first version of the compression pipeline is nearing completion**, with the source
+release planned for this month (December 2026). The first experimental build already
+works well on:
+
+- `.cells` — CMBoard Video RAM / Sprites Layout
+- `.zxscr` — ZX Spectrum screen layout
+- `.xsvf` — Xilinx XSVF
+- raw BF16 arrays
+
+Also published: source code of the **legacy demo decompressor** `demo/legacy_2025_2026_unpack_demo`, which unpacks the test data demonstrated in early 2026. 
+
+> **Important note (March 2026):** 
+The project has been officially renamed from **PUSH** to **PUSHK** to avoid name collisions with legacy archivers and unrelated projects. All documentation, source code, and references have been updated accordingly.
+
+## Abstract: Representation-First Entropy Management
 
 PUSHK is **not** a classical archiver and **not** just an improved coder. It is a complete compression pipeline that moves the heavy lifting to the data-representation stage. Rather than searching for patterns inside fixed data, PUSHK physically transforms the input so that it becomes *inherently* more compressible by itself.
 
-The March 23, 2026 preprint “PUSH Archiver: representation-first compression” (Viktor Glebov) formalizes this idea at a research level. It examines formal boundaries of provability, compares PUSHK to the Burrows-Wheeler Transform (BWT), and explains why this approach represents a genuine paradigm shift: **representation-first compression**.
+The March 23, 2026 preprint “PUSH Archiver: representation-first compression” (Viktor Glebov) formalizes this idea at a research level. It examines formal boundaries of provability, compares PUSHK to the Burrows-Wheeler Transform (BWT), and explains why this approach represents a domain-specific take on an established paradigm: **representation-first compression**.
 
 This README builds directly on our earlier analysis (“PUSH Архиватор: анализ и потенциал”) and integrates the latest preprint findings.
 
@@ -113,10 +132,17 @@ The preprint is refreshingly honest:
 - Adaptive preprocessing pipelines with automatic structure detection.
 - Hybrid workflows: PUSHK → PAQ (structural reduction + probabilistic modelling).
 
-**Current status (March 2026):**
+**Current status (December 2026):**
+- preprint published;
+- pipeline v1 complete, sources this month;
+- legacy demo decompressor sources released;
+- benchmarks after release.
+
+**Status on March 2026**
 - Preprint published.
 - Full source code expected within 4–6 months (Q3–Q4 2026). Working on table reindexing optimization
 - Benchmarks against PNG tiles, game assets, and scientific datasets planned immediately after code release.
+
 
 ## Final Thoughts
 
