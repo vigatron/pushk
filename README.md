@@ -22,7 +22,7 @@ works well on:
 - `.xsvf` — Xilinx XSVF
 - raw BF16 arrays
 
-Also published: source code of the **legacy demo decompressor** `demo/legacy_2025_2026_unpack_demo`, which unpacks the test data demonstrated in early 2026. 
+Also published: source code of the **legacy demo decompressor** [legacy_2025_2026_unpack_demo](./demo/legacy_2025_2026_unpack_demo), which unpacks the test data demonstrated in early 2026. 
 
 > **Important note (March 2026):** 
 The project has been officially renamed from **PUSH** to **PUSHK** to avoid name collisions with legacy archivers and unrelated projects. All documentation, source code, and references have been updated accordingly.
