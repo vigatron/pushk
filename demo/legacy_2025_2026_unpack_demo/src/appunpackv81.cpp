@@ -21,5 +21,5 @@ int main(int argc, char **argv) {
 	verr ret = unpck.unpack(fname, fnametbl);
     if( ret == vok ) dbg.txtnl("Done"); else dbg.txtnl("Failed!");
 
-    return ret ? 0 : 1; }
+    return ret; }
 
