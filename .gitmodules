@@ -1,0 +1,54 @@
+[submodule "pushk/src/extmods/vhlibplatform"]
+	path = pushk/src/extmods/vhlibplatform
+	url = https://github.com/vigatron/vhlibplatform
+[submodule "pushk/src/extmods/vhlibargs"]
+	path = pushk/src/extmods/vhlibargs
+	url = https://github.com/vigatron/vhlibargs
+[submodule "pushk/src/extmods/vhlibmetacrc"]
+	path = pushk/src/extmods/vhlibmetacrc
+	url = https://github.com/vigatron/vhlibmetacrc
+[submodule "pushk/src/extmods/vhlibbitptr"]
+	path = pushk/src/extmods/vhlibbitptr
+	url = https://github.com/vigatron/vhlibbitptr
+[submodule "pushk/src/extmods/vhlibtimerstamp"]
+	path = pushk/src/extmods/vhlibtimerstamp
+	url = https://github.com/vigatron/vhlibtimerstamp
+[submodule "pushk/src/extmods/vhlibfsys"]
+	path = pushk/src/extmods/vhlibfsys
+	url = https://github.com/vigatron/vhlibfsys
+[submodule "pushk/extapps/pushk2pre1move"]
+	path = pushk/extapps/pushk2pre1move
+	url = https://github.com/vigatron/pushk2pre1move
+	branch = main
+[submodule "pushk/extapps/pushk2pre2spc"]
+	path = pushk/extapps/pushk2pre2spc
+	url = https://github.com/vigatron/pushk2pre2spc
+	branch = main
+[submodule "pushk/extapps/pushk2pre3rdrop"]
+	path = pushk/extapps/pushk2pre3rdrop
+	url = https://github.com/vigatron/pushk2pre3rdrop
+	branch = main
+[submodule "pushk/extapps/pushk2pre4bf16"]
+	path = pushk/extapps/pushk2pre4bf16
+	url = https://github.com/vigatron/pushk2pre4bf16
+	branch = main
+[submodule "pushk/extapps/pushk2pre5xsvf"]
+	path = pushk/extapps/pushk2pre5xsvf
+	url = https://github.com/vigatron/pushk2pre5xsvf
+	branch = main
+[submodule "pushk/extapps/pushk2pre6splmr"]
+	path = pushk/extapps/pushk2pre6splmr
+	url = https://github.com/vigatron/pushk2pre6splmr
+	branch = main
+[submodule "pushk/extapps/pushk2pre7rle"]
+	path = pushk/extapps/pushk2pre7rle
+	url = https://github.com/vigatron/pushk2pre7rle
+	branch = main
+[submodule "pushk/extapps/pushk2scn1svg"]
+	path = pushk/extapps/pushk2scn1svg
+	url = https://github.com/vigatron/pushk2scn1svg
+	branch = main
+[submodule "pushk/extapps/vhpack81treesvg"]
+	path = pushk/extapps/vhpack81treesvg
+	url = https://github.com/vigatron/vhpack81treesvg
+	branch = main
