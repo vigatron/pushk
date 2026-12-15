@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Пример 10: упаковка PUSHK для data/cells/example10.cells.
+
+Результат: results/cells/example10.cells/example10.pushk
+Логи: tmp/pushk2/packtests/example10/ (каталог создаёт сама утилита).
+Параметры -S/-B/-cd не задаются — действуют значения утилиты по умолчанию.
+"""
+
+import sys
+
+from general.general_pushk import DEFAULT_LOGFOLDER, PROJECT_ROOT, run_pushk
+
+# Исходный файл и результат по умолчанию (читаются пакетными скриптами).
+SRCFILE = PROJECT_ROOT / "data" / "cells" / "example10.cells"
+DSTFILE = PROJECT_ROOT / "results" / "cells" / "example10.cells" / "example10.pushk"
+
+# Логи утилиты — в отдельную подпапку на файл, чтобы логи разных файлов
+# не смешивались.
+LOGFOLDER = DEFAULT_LOGFOLDER / "example10"
+
+
+def main(quiet: bool = False) -> int:
+    """Упаковать файл; `quiet=True` — без эха команды и лога утилиты."""
+    return run_pushk(srcfile=SRCFILE, dstfile=DSTFILE,
+                     logfolder=LOGFOLDER, quiet=quiet)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

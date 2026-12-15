@@ -1,0 +1,58 @@
+PUSHK Archiver — third-party data notice
+========================================
+
+Scope: this file applies to the contents of the directory pushk/data/vectors/.
+License text: see ./LICENSE (a verbatim copy of the Apache License, Version 2.0).
+Everything else in the PUSHK repository is covered by the MIT license in the root
+LICENSE file.
+
+Source work
+-----------
+Qwen3.5 model family weights — Qwen3.5-0.8B, Qwen3.5-2B, Qwen3.5-4B, Qwen3.5-9B.
+Copyright (C) Alibaba Cloud / Qwen Team.
+Distributed by the upstream authors under the Apache License, Version 2.0.
+
+What is included
+----------------
+The .bf16 files in this directory are short contiguous byte ranges taken from the
+BF16 GGUF distributions of the models listed above. They are stored without any
+transformation: raw little-endian bfloat16 values, no quantisation, no reordering,
+no re-encoding. Extracting a byte range is the only operation applied; the sequence
+of numeric values is identical to the corresponding range of the source tensor.
+
+Files
+-----
+qwen3.5-0.8b-vec-1024.bf16    2048 bytes   1024 BF16 values
+    sha256 662b0bc908258b0b33e7d06b60d1ca180604b865b204e4e725a87935543e6aec
+qwen3.5-2b-vec-2048.bf16      4096 bytes   2048 BF16 values
+    sha256 b338814aabb8c3a274e119878f1dcc97bc40ec3c57b2dc0587269ebb75d13fd3
+qwen3.5-4b-vec-2560.bf16      5120 bytes   2560 BF16 values
+    sha256 9f5cc7440fab2fc392f8d5c80b4411ec2b7fd8478c6f157d8bf2129509edb399
+qwen3.5-9b-vec-4096.bf16      8192 bytes   4096 BF16 values
+    sha256 eeb737f291cd19046449e9b40879d4c8d42d3e12c4366506e4e23dd300589bf6
+
+Purpose
+-------
+Benchmark and regression-test input for the PUSHK compression pipeline and for the
+pushk2pre4bf16 BF16 split tool. No other use is made of these fragments; they are
+not used to run, train, fine-tune or redistribute the models.
+
+Modifications
+-------------
+None. Under Apache License 2.0, section 4(b), this statement records that the
+redistributed fragments have not been modified.
+
+Upstream NOTICE
+---------------
+No separate NOTICE file was shipped together with the source weights; the upstream
+model repositories provide the Apache License 2.0 text only. If the distribution you
+take the weights from does include a NOTICE file, its attribution text must be
+reproduced here verbatim (Apache License 2.0, section 4(d)).
+
+No endorsement
+--------------
+PUSHK is not affiliated with, endorsed by, or sponsored by Alibaba Cloud or the Qwen
+Team. The "Qwen" name and the model names are used only to identify the origin of the
+data, as required for attribution.
+
+Questions about this notice: open an issue in the PUSHK repository.
