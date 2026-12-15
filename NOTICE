@@ -1,0 +1,21 @@
+PUSHK Archiver — third-party notices
+====================================
+
+The PUSHK source code and the project's own data are licensed under the MIT License;
+see the LICENSE file in the repository root.
+
+The following parts of the repository contain material from third parties and are
+covered by other terms:
+
+1. pushk/data/vectors/ — BF16 weight fragments extracted from the Qwen3.5 model family
+   (Qwen3.5-0.8B, Qwen3.5-2B, Qwen3.5-4B, Qwen3.5-9B), Copyright (C) Alibaba Cloud /
+   Qwen Team, licensed under the Apache License, Version 2.0.
+   License text: pushk/data/vectors/LICENSE
+   Attribution:  pushk/data/vectors/NOTICE
+
+2. External tools, submodules and libraries referenced through pushk/src/extmods/ and
+   pushk/extapps/ are distributed with their own license files; see the LICENSE file
+   inside each of those directories.
+
+Apache License 2.0 does not apply to the rest of the project, and the MIT license does
+not apply to the Qwen-derived test vectors.
